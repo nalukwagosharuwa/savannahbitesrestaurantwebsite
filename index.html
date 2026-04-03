@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Savannah Bites</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/styles.css">
+  <link href="bootstrap.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark custom-navbar fixed-top">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="#">
+  <img src="images/logo.jpg" alt="" width="40" class="me-2">
+  Savannah Bites
+</a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+    </button></a>
+
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="menu.html" class="nav-link">Menu</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero text-center text-white d-flex align-items-center">
+  <div class="container">
+    <h1>Welcome to Savannah Bites</h1>
+    <h3>Delicious African & Continental Cuisine</h3>
+    
+  </div>
+</section>
+
+<!-- Featured Dishes -->
+<section class="container py-5">
+  <h2 class="text-center mb-4">Featured Dishes</h2>
+  <div class="row">
+    <div class="col-md-4">
+      <div class="card">
+        <img src="images/food1.jpg" class="card-img-top">
+        <div class="card-body">
+          <h5>Grilled Chicken</h5>
+          <p>Served with fresh vegetables.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card">
+        <img src="images/food2.jpg" class="card-img-top">
+        <div class="card-body">
+          <h5>Rolex Special</h5>
+          <p>Ugandan classic with a twist.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card">
+        <img src="images/food3.jpg" class="card-img-top">
+        <div class="card-body">
+          <h5>Beef Steak</h5>
+          <p>Juicy and perfectly cooked.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="testimonials py-5 text-center">
+  <div class="container">
+    <h2 class="mb-5">What Our Customers Say</h2>
+
+    <div class="row">
+      <div class="col-md-4 mb-4">
+        <div class="testimonial-card p-4">
+          <p>"The food is absolutely amazing! The grilled chicken is my favorite. Highly recommend!"</p>
+          <h5 class="mt-3">— Sarah K.</h5>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <div class="testimonial-card p-4">
+          <p>"Best restaurant experience in Kampala. Great service and delicious meals!"</p>
+          <h5 class="mt-3">— James M.</h5>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <div class="testimonial-card p-4">
+          <p>"Beautiful environment and tasty food. I loved the fresh juice and desserts they were so tasty!"</p>
+          <h5 class="mt-3">— Aisha N.</h5>
+        </div>
+      </div>
+    <h2 class="text-center mb-4">
+<button class="btn btn-warning mt-3" data-bs-toggle="modal" data-bs-target="#reserveModal">
+      Reserve a Table
+    </button></h2>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="custom-footer text-white text-center p-4">
+  <h6>Savannah Bites</h6>
+  <p>Kampala, Uganda</p>
+  <p><a href="tel:+256749338738">Dial: +256749338738</a></p>
+  <p>© 2026 All Rights Reserved</p>
+</footer>
+
+<!-- Modal -->
+<div class="modal fade" id="reserveModal">
+<div class="modal-dialog">
+    <div class="modal-content p-4">
+    <h5>Reserve a Table</h5>
+    <input type="text" id="name" class="form-control mb-2" placeholder="Name">
+    <input type="email" id="email" class="form-control mb-2" placeholder="Email">
+    <button class="btn btn-success" onclick="validateForm()">Submit</button>
+    </div>
+</div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
